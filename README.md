@@ -1,6 +1,6 @@
 # Random Password Generator
 
-## Роберт Нуриахметов
+## Динар Абдуллин
 ## Дата Май 2026
 ## Вариант Random Password Generator
 ## Описание проекта
